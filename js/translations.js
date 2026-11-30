@@ -3,7 +3,7 @@
 
 const TRANSLATIONS = {
   en: {
-    "brand": "KKR SUPPLIERS",
+    "brand": "KKR EVENTS",
     "nav.home": "Home",
     "nav.services": "Services",
     "nav.catering": "Catering",
